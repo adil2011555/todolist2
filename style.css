@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    margin-top: 40px;
+}
+h3 {
+    color: #00FF66;
+    font-size: 30px;
+    font-weight: 600;
+}
+ul {
+  list-style: none; 
+  padding: 0;
+}
+li {
+  box-shadow: 0 4px 8px gray;    
+  padding: 5px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+.div {  
+  box-shadow: 0 4px 10px gray;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+  text-align: center;
+}
